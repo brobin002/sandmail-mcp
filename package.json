@@ -1,0 +1,28 @@
+{
+  "name": "sandmail-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for SandMail — Give AI agents disposable email inboxes with OTP extraction",
+  "main": "dist/index.js",
+  "bin": {
+    "sandmail-mcp": "dist/index.js"
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp", "sandmail", "ai-agent", "email", "otp",
+    "temp-mail", "disposable-email", "claude", "cursor"
+  ],
+  "author": "SandMail",
+  "license": "MIT",
+  "homepage": "https://sandmail.dev",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "^5.0.0"
+  }
+}
